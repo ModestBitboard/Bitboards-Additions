@@ -1,0 +1,15 @@
+{
+  "itemGroup.bitboard": "Bitboard's Additions",
+  "item.bitboard.bitboards_hat": "Bitboard's Hat",
+
+  "item.bitboard.bitboards_hat.tooltip": "A well-worn top hat fitted with a brass duck.",
+
+  "item.bitboard.music_disc_prototype": "Music Disc",
+  "item.bitboard.music_disc_prototype.desc": "TBD - Prototype",
+
+  "painting.bitboard.prototype.title": "Prototype",
+  "painting.bitboard.prototype.author": "ChaosSpelledWrong",
+
+  "advancements.bitboard.fashionable_prototype.title": "Fashionable Prototype",
+  "advancements.bitboard.fashionable_prototype.description": "Wear Bitboard's signature top hat"
+}

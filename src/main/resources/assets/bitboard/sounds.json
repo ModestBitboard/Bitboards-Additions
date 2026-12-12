@@ -1,0 +1,11 @@
+{
+  "music_disc.prototype": {
+    "subtitle": "item.bitboard.music_disc_prototype.desc",
+    "sounds": [
+      {
+        "name": "bitboard:music_disc/prototype",
+        "stream": true
+      }
+    ]
+  }
+}
